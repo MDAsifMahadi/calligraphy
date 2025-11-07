@@ -27,9 +27,8 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-black/10 dark:border-white/10">
-        <div className="container-max py-5 text-sm text-black/60 dark:text-white/60 flex items-center justify-between">
+        <div className="container-max py-5 text-sm text-black/60 dark:text-white/60 flex items-center justify-center">
           <p>© {new Date().getFullYear()} Calligraphy. সর্বস্বত্ব সংরক্ষিত।</p>
-          <p>ডেমো কনটেন্ট — পরিবর্তন করুন আপনার তথ্য দিয়ে।</p>
         </div>
       </div>
     </div>

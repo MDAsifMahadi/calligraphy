@@ -21,12 +21,19 @@ export default function Hero() {
 
       <div className="container-max pt-28 pb-24 sm:pt-36 sm:pb-32">
         <div className="max-w-3xl">
-          <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
+          {/* <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
             চমৎকার হস্তলিপি, আপনার ভাবনার রূপে
-          </h1>
+          </h1> */}
+
+
+           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-rose-500">
+  চমৎকার হস্তলিপি, আপনার ভাবনার রূপে
+</h1>
+
           <p className="mt-5 text-lg sm:text-xl text-black/80 dark:text-white/80">
-            যে কেউ চাইলে অর্ডার দিয়ে এখান থেকে কাস্টম কলিগ্রাফি তৈরি করাতে পারে।
+            যে কেউ চাইলে অর্ডার দিয়ে এখান থেকে কাস্টম ক্যালিগ্রাফি তৈরি করাতে পারে।
             পাশাপাশি আমাদের তৈরি করা প্রস্তুত শিল্পকর্মও ক্রয় করতে পারবেন।
+
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a

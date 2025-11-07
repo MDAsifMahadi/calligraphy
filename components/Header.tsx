@@ -7,7 +7,7 @@ import Link from 'next/link';
 
 const links = [
   { href: '#home', label: 'হোম' },
-  { href: '#gallery', label: 'কলিগ্রাফি' },
+  { href: '#gallery', label: 'ক্যালিগ্রাফি' },
   { href: '#contact', label: 'যোগাযোগ' },
 ];
 
@@ -90,5 +90,3 @@ export default function Header() {
     </div>
   );
 }
-
-

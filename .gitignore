@@ -11,6 +11,7 @@ dist/
 
 # Local environment variables
 .env.local
+.env
 .env.development.local
 .env.test.local
 .env.production.local
@@ -38,3 +39,4 @@ coverage/
 
 # Misc
 *.swp
+

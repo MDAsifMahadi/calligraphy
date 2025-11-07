@@ -175,7 +175,7 @@ function OrderModal({ onClose, mode, item }: { onClose: () => void; mode: 'custo
                       একটি সাইজ নির্বাচন করুন
                     </option>
                     {frameOptions.map((f) => (
-                      <option key={f.id} value={f.id}>
+                      <option key={f.id} value={f.id} className="text-black">
                         {f.size} — ৳ {f.price}
                       </option>
                     ))}

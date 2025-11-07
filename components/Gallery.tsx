@@ -43,7 +43,7 @@ export default function Gallery() {
     <div className="container-max py-20">
       <div className="mb-10 flex items-end justify-between">
         <div>
-          <h2 className="text-3xl sm:text-4xl font-bold">প্রস্তুত কলিগ্রাফি</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold">প্রস্তুত ক্যালিগ্রাফি</h2>
           <p className="mt-2 text-black/70 dark:text-white/70">ভালোবাসা দিয়ে তৈরি শিল্পকর্ম। এখনই সংগ্রহ করুন।</p>
         </div>
         <a href="#contact" className="hidden sm:inline-block text-primary hover:underline">
